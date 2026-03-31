@@ -1,0 +1,26 @@
+{
+  "name": "@anthropic-ai/claude-code-rebuild",
+  "version": "2.1.88",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node dist/cli.js --help"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "private": true,
+  "bin": {
+    "claude-rebuild": "dist/cli.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.4",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
